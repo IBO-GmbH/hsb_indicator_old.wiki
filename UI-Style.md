@@ -3,7 +3,7 @@ WIP
 # Font
 Currently used: **Clear Sans**, added in UI_Project asset folder for UI
 
-use **bpp 8** for all fonts, if not it will look pixelated
+use **bpp 2** for all fonts, bpp 1 looks pixelated and above the storage required for the fonts increases too far
 
 use **ASCII extended** 
 
@@ -18,12 +18,11 @@ currently used special symbols:
 currently set **custom** flags:
 `--no-compress --no-prefilter`
 
-## Project Fonts
-* Header 1 (thin, light, normal, medium, bold), size 36
 # Color
 * Green:
 * Yellow:
 * Orange:
 * Red:
 * Grey:
+
 # UI Elements
