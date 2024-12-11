@@ -1,3 +1,5 @@
+WIP
+
 # Font
 Currently used: **Clear Sans**, added in UI_Project asset folder for UI
 
@@ -9,12 +11,15 @@ range is set to **0x20-0xff**
 
 all **special characters** that will be used have to be put in the **'Symbols' field**.
 
-Currently used special symbols:
+currently used special symbols:
 
-ßüÜöÖäÄ
+`ßüÜöÖäÄ`
+
+currently set **custom** flags:
+`--no-compress --no-prefilter`
 
 ## Project Fonts
-* Header 1 (bold, normal, thin), size 36
+* Header 1 (thin, light, normal, medium, bold), size 36
 # Color
 * Green:
 * Yellow:
