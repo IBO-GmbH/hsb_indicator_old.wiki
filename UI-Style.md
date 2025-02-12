@@ -1,29 +1,22 @@
 WIP
 
 # Font
-Currently used: **Clear Sans**, added in UI_Project asset folder for UI
+Currently used: **Clear Sans Regular**, added in UI_Project asset folder for UI
 
-use **bpp 2** for all fonts, bpp 1 looks pixelated and above the storage required for the fonts increases too far
+use **bpp (bit per pixel) 8** for all fonts, bpp 1-2 is too pixelated, 4 might be an option if we run out of storage
 
 use **ASCII** 
 
-range is set to **0x20-0x7A**
-the font bitmaps take up a lot of space
+range is set to **0x20-0x7F**
 
 all **special characters** that will be used have to be put in the **'Symbols' field**.
 
 currently used special symbols:
 
-`ßüÜöÖäÄ`
-
-currently set **custom** flags:
-`--no-compress --no-prefilter`
+`ßüÜöÖäÄ°`
 
 # Color
-* Green:
-* Yellow:
-* Orange:
-* Red:
-* Grey:
-
-# UI Elements
+* green: #19d42d
+* red: #ff0000
+* light grey: #d1d1d1
+* grey: #929292
